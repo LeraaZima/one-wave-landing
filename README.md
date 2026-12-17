@@ -34,9 +34,14 @@ npm run preview
 ## Ссылки
 
 - [NPM: one-wave-ui](https://www.npmjs.com/package/one-wave-ui)
-- [GitHub библиотеки](https://github.com/one-wave-ui/one-wave-ui)
-- [Storybook библиотеки](https://one-wave-ui.github.io/one-wave-ui/)
+- [GitHub библиотеки](https://github.com/LeraaZima/one-wave-ui)
+- [Storybook библиотеки](https://one-wave-ui.vercel.app/)
 
 ## Размещение
 
 В проект добавлен [vercel.json](./vercel.json) с настройками Vite. Для публикации подключите репозиторий в Vercel и используйте стандартную команду `npm run build`.
+
+## Опубликованный проект
+
+- Лендинг: https://one-wave-landing-p3yj.vercel.app/
+- GitHub: https://github.com/LeraaZima/one-wave-landing
